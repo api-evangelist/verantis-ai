@@ -1,4 +1,4 @@
-# verantis-ai
+# Verantis
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,114 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-verantis-ai is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://verantis.ai/
+Verantis provides a verified directory for machine payments, offering a centralized MCP server that can be accessed remotely via https://api.verantis.ai/mcp. The platform aggregates payment data, supports integration through raw HTTP JSON APIs, and includes documentation, methodology, and terms. It is intended for informational use and does not constitute financial, investment, or legal advice. Verantis aims to improve transparency and accessibility of machine payment data for developers and analysts.
+
+**Areas:** Company · Payments · Directory · MachinePayments · API
+
+## Verantis on APIs.io
+
+Everything profiled for Verantis is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/verantis-ai/](https://apis.io/providers/verantis-ai/)** — or go straight to one of the APIs or properties below.
+
+### APIs (7)
+
+- [Verantis Check API](https://apis.io/apis/verantis-ai/verantis-ai-check-api/) — The Check API from Verantis, for check.
+- [Verantis Entities API](https://apis.io/apis/verantis-ai/verantis-ai-entities-api/) — The Entities API from Verantis, for entities.
+- [Verantis Operators API](https://apis.io/apis/verantis-ai/verantis-ai-operators-api/) — The Operators API from Verantis, for operators.
+- [Verantis Overview API](https://apis.io/apis/verantis-ai/verantis-ai-overview-api/) — The Overview API from Verantis, for overview.
+- [Verantis Services API](https://apis.io/apis/verantis-ai/verantis-ai-services-api/) — The Services API from Verantis, for services.
+- [Verantis Stats API](https://apis.io/apis/verantis-ai/verantis-ai-stats-api/) — The Stats API from Verantis, for stats.
+- [Verantis Verdict API](https://apis.io/apis/verantis-ai/verantis-ai-verdict-api/) — The Verdict API from Verantis, for verdict.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Verantis Agentic Access](https://apis.io/agentic-access/verantis-ai/verantis-ai-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Verantis API Rules](https://apis.io/rules/verantis-ai/verantis-ai-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Verantis Domain Security](https://apis.io/security/verantis-ai/verantis-ai-domain-security/)
+- [Verantis Vulnerability Disclosure](https://apis.io/security/verantis-ai/verantis-ai-vulnerability-disclosure/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://verantis.ai/)
+- [Documentation](https://verantis.ai/api)
+- [API reference](https://verantis.ai/api)
+- [Security](https://verantis.ai/terms)
+- [Terms of service](https://verantis.ai/terms)
+- [Privacy policy](https://verantis.ai/privacy)
+
+## API Evangelist rating
+
+**Kin Score 36.6** — thin · rubric 0.30.0 · scored 2026-11-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.7 |
+| Contract quality | 45.2 |
+| Contract governance | 65.5 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 26.2 |
+| Access clarity | 17.0 |
+
+**Agent readiness 28.2** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 22.3** — Payments
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/verantis-ai/](https://apis.io/providers/verantis-ai/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Verantis: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/verantis-ai/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
